@@ -1,0 +1,12 @@
+# Package traits — tcl
+# Tcl interpreter and scripting runtime; bytecode compilation and event loops.
+workload_profileable=yes
+loop_heavy=no
+threads_self_managed=yes
+alias_clean=no
+alignment_clean=yes
+strict_fp=no
+mp_candidate=no
+large_locality_sensitive=no
+vis_beneficial=no
+expected_outputs=binary,headers,library,man
